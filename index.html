@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Modern responsive personal portfolio">
+  <title>Portfolio | Your Name</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="container nav">
+      <a href="#" class="logo">Portfolio<span>.</span></a>
+      <ul class="nav-links">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+      </ul>
+      <button id="theme-toggle" aria-label="Toggle dark/light mode">
+        <svg class="icon sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="12" cy="12" r="5"></circle>
+          <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"></path>
+        </svg>
+        <svg class="icon moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="hero" class="section hero">
+      <div class="container hero-grid">
+        <div class="hero-content fade-in-up">
+          <p class="subtitle">Hello, I'm</p>
+          <h1 class="title">Your Name</h1>
+          <p class="description">
+            A passionate front-end developer crafting responsive, accessible, and visually stunning web experiences.
+          </p>
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="#about" class="btn btn-secondary">Learn More</a>
+          </div>
+        </div>
+        <div class="hero-image fade-in-up delay-1">
+          <img src="./jothi.jfif" alt="Profile picture" class="profile-img">
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section about">
+      <div class="container about-grid">
+        <div class="about-image fade-in-up">
+          <img src="./jothi.jfif" alt="About me" class="profile-img about-img">
+        </div>
+        <div class="about-content fade-in-up delay-1">
+          <h2 class="section-title">About Me</h2>
+          <p>
+            I specialize in building modern web applications with clean, maintainable code. With a strong foundation in UI/UX principles and performance optimization, I bridge the gap between design and development.
+          </p>
+          <p>
+            When I'm not coding, I'm exploring new technologies, contributing to open-source, or hiking nature trails to recharge creatively.
+          </p>
+          <div class="stats">
+            <div class="stat">
+              <h3>3+</h3>
+              <span>Years Exp.</span>
+            </div>
+            <div class="stat">
+              <h3>20+</h3>
+              <span>Projects</span>
+            </div>
+            <div class="stat">
+              <h3>15+</h3>
+              <span>Clients</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section skills">
+      <div class="container">
+        <h2 class="section-title fade-in-up">My Skills</h2>
+        <div class="skills-grid">
+          <div class="skill-card fade-in-up delay-1">
+            <div class="icon-box">🌐</div>
+            <h3>HTML5 & CSS3</h3>
+            <p>Semantic markup, Flexbox, Grid, modern animations</p>
+          </div>
+          <div class="skill-card fade-in-up delay-2">
+            <div class="icon-box">⚡</div>
+            <h3>JavaScript</h3>
+            <p>ES6+, DOM manipulation, APIs, async/await</p>
+          </div>
+          <div class="skill-card fade-in-up delay-3">
+            <div class="icon-box">📱</div>
+            <h3>Responsive Design</h3>
+            <p>Mobile-first, cross-browser, performance optimization</p>
+          </div>
+          <div class="skill-card fade-in-up delay-4">
+            <div class="icon-box">🛠️</div>
+            <h3>Tools & Git</h3>
+            <p>VS Code, Git/GitHub, npm, Vite, Figma</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section projects">
+      <div class="container">
+        <h2 class="section-title fade-in-up">Featured Projects</h2>
+        <div class="projects-grid">
+          <article class="project-card fade-in-up delay-1">
+            <div class="project-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);"></div>
+            <div class="project-content">
+              <h3>E-Commerce Dashboard</h3>
+              <p>Real-time analytics UI with dark mode and data visualization.</p>
+              <div class="tech-tags">
+                <span>HTML</span><span>CSS</span><span>JS</span><span>Chart.js</span>
+              </div>
+              <a href="#" class="project-link">View Demo →</a>
+            </div>
+          </article>
+          <article class="project-card fade-in-up delay-2">
+            <div class="project-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);"></div>
+            <div class="project-content">
+              <h3>Task Manager App</h3>
+              <p>Drag-and-drop kanban board with local storage persistence.</p>
+              <div class="tech-tags">
+                <span>JavaScript</span><span>LocalStorage</span><span>UI/UX</span>
+              </div>
+              <a href="#" class="project-link">View Demo →</a>
+            </div>
+          </article>
+          <article class="project-card fade-in-up delay-3">
+            <div class="project-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);"></div>
+            <div class="project-content">
+              <h3>Weather API Tracker</h3>
+              <p>Location-based forecasts with animated weather icons.</p>
+              <div class="tech-tags">
+                <span>Fetch API</span><span>CSS Animations</span><span>Responsive</span>
+              </div>
+              <a href="#" class="project-link">View Demo →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; <span id="year"></span> Your Name. All rights reserved.</p>
+      <div class="socials">
+        <a href="#" aria-label="GitHub">GH</a>
+        <a href="#" aria-label="LinkedIn">LI</a>
+        <a href="#" aria-label="Twitter">TW</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
